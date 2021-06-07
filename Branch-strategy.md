@@ -1,4 +1,4 @@
-## 👉 branch strategy
+## 👉 Branch strategy
 
 |Branch|Description|
 |---|---|
