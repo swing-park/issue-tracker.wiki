@@ -3,7 +3,7 @@
 |Branch|Description|
 |---|---|
 |`team-10`|BE,FE,IOS 통합 브랜치|
-|`dev/frontend`|FE의 개발 브랜치|
+|`dev/frontend` or `dev-frontend` |FE의 개발 브랜치|
 |`dev/backend`|BE의 개발 브랜치|
 |`dev/ios`|IOS의 개발 브랜치|
 |`feature/class명/something`|feature 브랜치 (feature-클래스명-작업명)|
