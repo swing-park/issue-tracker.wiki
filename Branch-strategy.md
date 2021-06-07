@@ -1,6 +1,6 @@
 ## 👉 branch convention
 
-|Branch|User|Description|
+|Branch|Description|
 |---|---|
 |`team-10`|BE,FE,IOS 통합 브랜치|
 |`dev-frontend`|FE의 개발 브랜치|
