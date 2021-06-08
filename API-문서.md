@@ -31,14 +31,14 @@ Response
             "isOpen" : True | False,
             "assignee" : [
                 {
-			'username' : String, (아이디값)
-			'img' : String
+			"username" : String, (아이디값)
+			"img" : String
 		}
             ],
-            'label' : [
+            "label" : [
 		{
-			'title' : String,
-			'color' : String
+			"title" : String,
+			"color" : String
 		}
             ]
         }
