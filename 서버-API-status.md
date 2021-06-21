@@ -24,3 +24,7 @@
 | POST `/milestone` | 마일스톤 생성      | 👍      |
 | PUT `/milestone`  | 마일스톤 수정      | 👍      |
 
+## 유저 관련
+|URL|기능|status|
+|--|--|--|
+|GET `/user`|유저 조회|👍|
