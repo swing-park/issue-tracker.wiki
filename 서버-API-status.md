@@ -2,8 +2,8 @@
 | URL                                | 기능                      | status |
 | ---------------------------------- | ------------------------- | ------ |
 | GET `/issue`                       | 이슈 목록 조회(open=true) | 👍      |
-| POST `/issue`                      | 이슈 생성                 | 👎      |
-| PATCH `/issue`                     | 여러 이슈 상태 변경       | 👎      |
+| POST `/issue`                      | 이슈 생성                 | 👍      |
+| PATCH `/issue`                     | 여러 이슈 상태 변경       | 👍      |
 | GET `/issue/{issueId}`             | 이슈 상세 조회            | 👍      |
 | PATCH `/issue/{issueId}/title`     | 이슈 타이틀 변경          | 👍      |
 | PATCH `/issue/{issueId}/assignee`  | 이슈 담당자 변경          | 👍      |
@@ -16,6 +16,7 @@
 | GET `/label`  | 전체 레이블 조회 | 👍      |
 | POST `/label` | 레이블 생성      | 👍      |
 | PUT `/label`  | 레이블 수정      | 👍      |
+| ㅇ
 
 ## 마일스톤 관련
 | URL               | 기능               | status |
