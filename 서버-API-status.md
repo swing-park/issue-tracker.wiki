@@ -15,8 +15,8 @@
 | ------------- | ---------------- | ------ |
 | GET `/label`  | 전체 레이블 조회 | 👍      |
 | POST `/label` | 레이블 생성      | 👍      |
-| PUT `/label`  | 레이블 수정      | 👍      |
-| ㅇ
+| PUT `/label/{labelId}`  | 레이블 수정      | 👍      |
+| DELETE `/label/{labelId}` | 레이블 삭제|👍}
 
 ## 마일스톤 관련
 | URL               | 기능               | status |
@@ -24,6 +24,7 @@
 | GET `/milestone`  | 전체 마일스톤 조회 | 👍      |
 | POST `/milestone` | 마일스톤 생성      | 👍      |
 | PUT `/milestone`  | 마일스톤 수정      | 👍      |
+|DELETE `/milestone/{milestoneId}`|마일스톤 삭제|👍|
 
 ## 유저 관련
 |URL|기능|status|
